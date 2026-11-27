@@ -19,7 +19,8 @@ This project analyzes the 2022 annual sales data for **Vrinda Store**, an appare
 - **Download Complete Excel Workbook (Cleaned Data, Pivot Tables & Dashboard):** [vrinda-store-annual-sales-dashboard-2022.xlsx](https://github.com/<your-github-username>/Vrinda-Store-Annual-Sales-Analysis-Excel/blob/main/workbook/vrinda-store-annual-sales-dashboard-2022.xlsx)
 
 ## Dashboard Preview
-![Vrinda Store Annual Report 2022](images/vrinda-store-dashboard.png)
+<img width="1770" height="537" alt="vrinda-store-dashboard" src="https://github.com/user-attachments/assets/fc937ad7-3a26-4600-8f6a-9c4364ea5a28" />
+
 
 ## Data Cleaning & Preparation
 Before building the visualizations, the raw sales data was cleaned and structured in Excel:
