@@ -15,7 +15,7 @@
 This project analyzes the 2022 annual sales data for **Vrinda Store**, an apparel and retail brand. The objective is to evaluate customer purchasing behavior, identify top-performing sales channels and regions, and deliver actionable recommendations to grow revenue in 2023.
 
 ## Dataset & Workbook
-- <a href="https://github.com/ArmanNexus/Vrinda-Store-Annual-Sales-Analysis-Excel/blob/main/vrinda-store-annual-sales-dashboard-2022.xlsx">Dataset </a>
+- **Download Complete Excel Workbook:** [vrinda-store-annual-sales-dashboard-2022.xlsx](https://github.com/ArmanNexus/Vrinda-Store-Annual-Sales-Analysis-Excel/raw/main/vrinda-store-annual-sales-dashboard-2022.xlsx)
 - **Source:** Vrinda Store Annual Sales Dataset (2022) — 31,000+ transaction records covering order details, customer demographics, shipping states, sales channels, and product categories.
 
 
