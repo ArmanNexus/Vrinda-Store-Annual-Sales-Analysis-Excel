@@ -16,7 +16,7 @@ This project analyzes the 2022 annual sales data for **Vrinda Store**, an appare
 
 ## Dataset & Workbook
 - **Source:** Vrinda Store Annual Sales Dataset (2022) — 31,000+ transaction records covering order details, customer demographics, shipping states, sales channels, and product categories.
-- **Download Complete Excel Workbook (Cleaned Data, Pivot Tables & Dashboard):** [vrinda-store-annual-sales-dashboard-2022.xlsx](https://github.com/<your-github-username>/Vrinda-Store-Annual-Sales-Analysis-Excel/blob/main/workbook/vrinda-store-annual-sales-dashboard-2022.xlsx)
+- **Download Complete Excel Workbook (Cleaned Data, Pivot Tables & Dashboard):** [vrinda-store-annual-sales-dashboard-2022.xlsx](workbook/vrinda-store-annual-sales-dashboard-2022.xlsx)
 
 ## Dashboard Preview
 <img width="1770" height="537" alt="vrinda-store-dashboard" src="https://github.com/user-attachments/assets/fc937ad7-3a26-4600-8f6a-9c4364ea5a28" />
